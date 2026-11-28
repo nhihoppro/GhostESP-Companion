@@ -1,8 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">GhostESP Companion</string>
     <string name="app_name_short">GhostESP</string>
-
-    <!-- Navigation Titles -->
     <string name="title_dashboard">Дашборд</string>
     <string name="title_wifi">WiFi</string>
     <string name="title_ble">BLE</string>
@@ -12,7 +11,7 @@
     <string name="title_terminal">Терминал</string>
     <string name="terminal_welcome">Терминал GhostESP</string>
     <string name="terminal_help_hint">Введите \'help\' для списка команд</string>
-    <string name="terminal_command_prompt">Введите команду&#8230;</string>
+    <string name="terminal_command_prompt">Введите команду…</string>
     <string name="terminal_disconnected">Отключено</string>
     <string name="terminal_connected_wireless">Подключено по беспроводной сети</string>
     <string name="terminal_connected_usb">Подключено через USB</string>
@@ -20,7 +19,7 @@
     <string name="title_network_details">Детали сети</string>
     <string name="title_track_ap">Отслеживание AP</string>
     <string name="label_tracking_target">Цель отслеживания</string>
-    <string name="msg_waiting_signal">Ожидание данных сигнала&#8230;</string>
+    <string name="msg_waiting_signal">Ожидание данных сигнала…</string>
     <string name="msg_press_play_hint">Нажмите play для начала отслеживания</string>
     <string name="label_how_to_use">Как использовать</string>
     <string name="msg_track_instructions">\u2022 Подойдите ближе для усиления сигнала\n\u2022 Отойдите дальше для ослабления сигнала\n\u2022 Используйте для поиска физического расположения AP</string>
@@ -35,10 +34,10 @@
     <string name="title_handshake_capture">Захват Handshake</string>
     <string name="label_ready_to_capture">Готов к захвату</string>
     <string name="msg_handshake_captured">Handshake захвачен! (%1$s)</string>
-    <string name="msg_listening_handshakes">Прослушивание handshake&#8230;</string>
-    <string name="msg_listening_on_channel">Прослушивание на канале %1$d&#8230;</string>
+    <string name="msg_listening_handshakes">Прослушивание handshake…</string>
+    <string name="msg_listening_on_channel">Прослушивание на канале %1$d…</string>
     <string name="msg_capture_stopped">Захват остановлен</string>
-    <string name="msg_starting_capture">Запуск захвата&#8230;</string>
+    <string name="msg_starting_capture">Запуск захвата…</string>
     <string name="label_target_network">Целевая сеть</string>
     <string name="label_capture_saved">Захват сохранен</string>
     <string name="label_handshakes_captured">Захвачено Handshake</string>
@@ -47,7 +46,7 @@
     <string name="label_tips">Советы</string>
     <string name="msg_handshake_tips">\u2022 Переподключите WiFi на целевом устройстве для вызова handshake\n\u2022 Несколько handshake увеличивают шансы на взлом\n\u2022 Deauth-атаки могут принудительно вызвать переподключение</string>
     <string name="action_start_capture">Начать захват</string>
-    <string name="label_listening">Прослушивание&#8230;</string>
+    <string name="label_listening">Прослушивание…</string>
     <string name="msg_waiting_for_auth">Ожидание аутентификации устройства</string>
     <string name="msg_press_start_hint">Нажмите старт для начала</string>
     <string name="title_evil_portal">Evil Portal</string>
@@ -96,7 +95,7 @@
     <string name="msg_read_error">Ошибка чтения файла: %1$s</string>
     <string name="title_scan_devices">Поиск устройств</string>
     <string name="title_flipper_detection">Поиск Flipper</string>
-    <string name="msg_scanning_flippers">Поиск устройств Flipper&#8230;</string>
+    <string name="msg_scanning_flippers">Поиск устройств Flipper…</string>
     <string name="msg_scan_complete_idle">Поиск завершен или ожидание</string>
     <string name="label_detected_flippers">Найденные Flipper (%1$d)</string>
     <string name="msg_no_flippers_detected">Устройства Flipper не обнаружены</string>
@@ -108,7 +107,7 @@
     <string name="msg_move_to_find_device">Двигайтесь, чтобы найти устройство</string>
     <string name="title_gatt_services">GATT сервисы</string>
     <string name="label_gatt_device">GATT устройство</string>
-    <string name="msg_enumerating_services">Перечисление сервисов&#8230;</string>
+    <string name="msg_enumerating_services">Перечисление сервисов…</string>
     <string name="label_services_count">Сервисы (%1$d)</string>
     <string name="msg_connect_to_enumerate">Подключитесь к устройству для перечисления сервисов</string>
     <string name="label_unknown_service">Неизвестный сервис</string>
@@ -155,7 +154,7 @@
     <string name="title_remotes">Пульты</string>
     <string name="title_remote_details">Детали пульта</string>
     <string name="label_add_button">Добавить кнопку</string>
-    <string name="msg_loading_buttons">Загрузка кнопок&#8230;</string>
+    <string name="msg_loading_buttons">Загрузка кнопок…</string>
     <string name="msg_no_buttons_found">Кнопки не найдены</string>
     <string name="msg_add_button_hint">Используйте \'Добавить кнопку\' для захвата сигналов</string>
     <string name="msg_transmitting">TX</string>
@@ -167,7 +166,7 @@
     <string name="action_capture_another">Захватить еще один</string>
     <string name="msg_tap_to_transmit">Нажимайте кнопки для передачи ИК сигналов</string>
     <string name="title_learn_signal">Обучение сигналу</string>
-    <string name="msg_waiting_for_ir">Ожидание ИК сигнала&#8230;</string>
+    <string name="msg_waiting_for_ir">Ожидание ИК сигнала…</string>
     <string name="msg_point_remote_hint">Направьте пульт на ИК-приемник GhostESP</string>
     <string name="msg_timeout_30s">Таймаут через 30 секунд</string>
     <string name="msg_signal_learned">Сигнал захвачен!</string>
@@ -274,143 +273,7 @@
     <string name="label_folder">Папка</string>
     <string name="msg_transfer_failed">Ошибка передачи: %1$s</string>
     <string name="msg_transfer_cancelled">Передача отменена</string>
-    <string name="msg_loading_files">Загрузка файлов&#8230 метки можно записать на пустые карты или эмулировать. Выберите метку для просмотра доступных действий.</string>
-    <string name="title_delete_tag">Удалить метку?</string>
-    <string name="msg_delete_tag_confirm">Вы уверены, что хотите удалить \"%1$s\"? Это действие нельзя отменить.</string>
-    <string name="title_edit_tag">Изменить метку</string>
-    <string name="label_tag_name">Имя метки</string>
-    <string name="label_uid">UID</string>
-    <string name="label_size">Размер</string>
-    <string name="label_saved_at">Сохранено</string>
-    <string name="label_yes">Да</string>
-    <string name="label_no">Нет</string>
-    <string name="msg_minutes_ago">%1$d мин. назад</string>
-    <string name="msg_hours_ago">%1$d ч. назад</string>
-    <string name="msg_days_ago">%1$d дн. назад</string>
-    <string name="msg_weeks_ago">%1$d нед. назад</string>
-    <string name="title_remotes">Пульты</string>
-    <string name="title_remote_details">Детали пульта</string>
-    <string name="label_add_button">Добавить кнопку</string>
-    <string name="msg_loading_buttons">Загрузка кнопок&#8230;</string>
-    <string name="msg_no_buttons_found">Кнопки не найдены</string>
-    <string name="msg_add_button_hint">Используйте \'Добавить кнопку\' для захвата сигналов</string>
-    <string name="msg_transmitting">TX</string>
-    <string name="title_add_button_to">Добавить кнопку в %1$s</string>
-    <string name="msg_press_to_capture_10s">Нажмите кнопку для захвата (таймаут 10с)</string>
-    <string name="msg_signal_captured">Сигнал захвачен!</string>
-    <string name="msg_capture_new_signal">Захватить новый ИК сигнал</string>
-    <string name="msg_append_to_file_hint">Сигнал будет добавлен в файл этого пульта</string>
-    <string name="action_capture_another">Захватить еще один</string>
-    <string name="msg_tap_to_transmit">Нажимайте кнопки для передачи ИК сигналов</string>
-    <string name="title_learn_signal">Обучение сигналу</string>
-    <string name="msg_waiting_for_ir">Ожидание ИК сигнала&#8230;</string>
-    <string name="msg_point_remote_hint">Направьте пульт на ИК-приемник GhostESP</string>
-    <string name="msg_timeout_30s">Таймаут через 30 секунд</string>
-    <string name="msg_signal_learned">Сигнал захвачен!</string>
-    <string name="label_protocol">Протокол</string>
-    <string name="label_ready_to_learn">Готов к обучению</string>
-    <string name="msg_press_to_start_learning">Нажмите кнопку ниже, чтобы начать обучение</string>
-    <string name="action_stop_learning">Стоп обучение</string>
-    <string name="action_start_learning">Старт обучение</string>
-    <string name="label_signal_details">Детали сигнала</string>
-    <string name="label_address">Адрес</string>
-    <string name="label_command">Команда</string>
-    <string name="label_raw_samples">Raw сэмплы</string>
-    <string name="msg_saved_to_path">Сохранено в: %1$s</string>
-    <string name="label_learned_signals_count">Обученные сигналы (%1$d)</string>
-    <string name="msg_ir_learn_hint">Направьте ИК-пульт на ИК-приемник GhostESP и нажмите кнопку для захвата сигнала. Затем сигнал можно сохранить или воспроизвести.</string>
-    <string name="msg_ir_rx_unsupported">Это устройство не имеет ИК-приемника. Обучение ИК-сигналам требует аппаратной поддержки ИК-приемника.</string>
-    <string name="title_add_to_local">Добавить в локальный список</string>
-    <string name="msg_enter_signal_name">Введите имя для этого сигнала:</string>
-    <string name="label_signal_name">Имя сигнала</string>
-    <string name="placeholder_signal_name">напр., Питание ТВ</string>
-    <string name="msg_firmware_saved_to">Прошивка сохранена в: %1$s</string>
-    <string name="label_ready_for_ir_learn">Готов к обучению ИК-сигналам</string>
-    <string name="title_bad_usb">BadUSB</string>
-    <string name="msg_running_script">Запущено: %1$s</string>
-    <string name="label_scripts_count">Скрипты (%1$d)</string>
-    <string name="msg_badusb_not_connected">Подключитесь к устройству GhostESP для просмотра и запуска скриптов BadUSB.</string>
-    <string name="msg_no_scripts_found">Скрипты не найдены прошивкой. Поместите файлы DuckyScript в /mnt/ghostesp/badusb/ и обновите.</string>
-    <string name="label_firmware_script">Скрипт прошивки</string>
-    <string name="label_direct_keyboard">Прямой ввод с клавиатуры</string>
-    <string name="msg_keyboard_commands_hint">Использует команды прошивки: badusb keyboard_start, badusb type, badusb keyboard_stop.</string>
-    <string name="action_stop_keyboard">Стоп клава</string>
-    <string name="action_start_keyboard">Старт клава</string>
-    <string name="label_text_to_type">Текст для ввода</string>
-    <string name="action_type_text">Ввести текст</string>
-    <string name="label_mouse_jiggler">Mouse Jiggler</string>
-    <string name="msg_jiggler_commands_hint">Использует badusb jiggle_start/stop</string>
-    <string name="msg_badusb_warning">Запускайте полезную нагрузку BadUSB только на системах, которыми вы владеете или на тестирование которых у вас есть явное разрешение.</string>
-    <string name="msg_ready_for_badusb">Готов к командам BadUSB</string>
-    <string name="msg_badusb_unsupported">Эта прошивка/устройство не сообщает о поддержке BadUSB. Команды USB HID могут не работать.</string>
-    <string name="title_gps_wardrive">GPS / Wardrive</string>
-    <string name="label_phone_gps">Phone GPS</string>
-    <string name="label_current_location">Текущее местоположение</string>
-    <string name="label_ghostesp_gps">GhostESP GPS</string>
-    <string name="label_device_location">Местоположение устройства</string>
-    <string name="label_privacy_mode">Режим приватности</string>
-    <string name="msg_map_hidden">Карта скрыта для защиты местоположения</string>
-    <string name="msg_gps_not_supported">Это устройство не сообщает о поддержке GPS. Для Wardrive на устройстве нужен GPS-модуль, но Phone GPS Wardrive может использовать местоположение этого телефона.</string>
-    <string name="title_sd_required">Нужна SD-карта</string>
-    <string name="msg_sd_required_wardrive">Wardrive требует наличия SD-карты в устройстве GhostESP. CSV-файлы сохраняются в ghostesp/gps на SD-карте устройства.</string>
-    <string name="label_gps_ready">GPS готов</string>
-    <string name="label_phone_gps_mode">Режим Phone GPS</string>
-    <string name="msg_phone_gps_hint">Кнопки Wardrive используют GPS телефона</string>
-    <string name="msg_device_gps_hint">Кнопки Wardrive используют GPS устройства</string>
-    <string name="action_stop_wardrive">Стоп Wardrive</string>
-    <string name="action_start_wardrive">Старт Wardrive</string>
-    <string name="action_stop_ble_wd">Стоп BLE WD</string>
-    <string name="action_start_ble_wd">BLE Wardrive</string>
-    <string name="label_lat">Широта</string>
-    <string name="label_lon">Долгота</string>
-    <string name="label_sats">Спутники</string>
-    <string name="label_alt">Высота</string>
-    <string name="label_aps">Точки</string>
-    <string name="msg_gps_rejected">%1$d GPS отклонено</string>
-    <string name="label_saved_csvs">Сохраненные CSV (%1$d)</string>
-    <string name="title_saved_csvs">Сохраненные Wardrive CSV</string>
-    <string name="msg_no_saved_csvs">Нет сохраненных CSV</string>
-    <string name="msg_phone_csvs_hint">CSV-файлы Phone GPS Wardrive появятся здесь</string>
-    <string name="title_delete_csv">Удалить CSV?</string>
-    <string name="msg_delete_csv_confirm">Вы уверены, что хотите удалить \"%1$s\"?</string>
-    <string name="title_ethernet">Ethernet</string>
-    <string name="label_ip_address">IP-адрес</string>
-    <string name="label_subnet_mask">Маска подсети</string>
-    <string name="label_gateway">Шлюз</string>
-    <string name="label_dns">DNS</string>
-    <string name="label_network_tools">Сетевые инструменты</string>
-    <string name="label_network_information">Информация Сети</string>
-    <string name="label_fingerprint">Fingerprint</string>
-    <string name="label_http">HTTP</string>
-    <string name="label_target_ip_range">Целевой IP/диапазон (опц.)</string>
-    <string name="placeholder_ip_range">напр., 192.168.1.0/24</string>
-    <string name="action_start_network_scan">Начать сканирование сети</string>
-    <string name="label_discovered_devices">Найденные устройства (%1$d)</string>
-    <string name="label_target_ip">Целевой IP</string>
-    <string name="placeholder_target_ip">напр., 192.168.1.1</string>
-    <string name="action_fingerprint_device">Fingerprint устройства</string>
-    <string name="label_domain_or_ip">Домен или IP</string>
-    <string name="placeholder_domain">напр., example.com</string>
-    <string name="action_lookup">Lookup</string>
-    <string name="action_reverse">Reverse</string>
-    <string name="label_url">URL</string>
-    <string name="placeholder_url">напр., http://example.com</string>
-    <string name="action_send_request">Отправить запрос</string>
-    <string name="msg_ethernet_adapter_required">Для работы сетевых инструментов требуется совместимый сетевой адаптер, подключенный к устройству GhostESP.</string>
-    <string name="msg_ethernet_unsupported">Это устройство не сообщает о поддержке Ethernet. Сетевые инструменты требуют Ethernet-адаптер.</string>
-    <string name="msg_ethernet_coming_soon">Функции Ethernet находятся в разработке. Сканирование сети и инструменты появятся скоро.</string>
-    <string name="label_ethernet_ready">Ethernet готов</string>
-    <string name="title_sd_manager">Менеджер SD</string>
-    <string name="action_open_downloads">Открыть папку загрузок</string>
-    <string name="label_up">Вверх</string>
-    <string name="msg_downloading">Загрузка %1$s</string>
-    <string name="msg_uploading">Выгрузка %1$s</string>
-    <string name="msg_downloaded">Загружено %1$s</string>
-    <string name="action_open">Открыть</string>
-    <string name="label_folder">Папка</string>
-    <string name="msg_transfer_failed">Ошибка передачи: %1$s</string>
-    <string name="msg_transfer_cancelled">Передача отменена</string>
-    <string name="msg_loading_files">Загрузка файлов&#8230;</string>
+    <string name="msg_loading_files">Загрузка файлов…</string>
     <string name="msg_no_files_found">Файлы не найдены</string>
     <string name="msg_sd_empty_hint">SD-карта пуста или не вставлена</string>
     <string name="msg_sd_unsupported">Это устройство не имеет SD-карты. Хранение и управление файлами требует наличия SD-карты.</string>
@@ -420,10 +283,9 @@
     <string name="action_create">Создать</string>
     <string name="label_sd_ready">SD-карта готова</string>
     <string name="msg_connection_active">Соединение активно</string>
-    <!-- Connection Status -->
     <string name="status_connected">Подключено</string>
     <string name="status_disconnected">Отключено</string>
-    <string name="status_connecting">Подключение&#8230;</string>
+    <string name="status_connecting">Подключение…</string>
     <string name="status_error">Ошибка подключения</string>
     <string name="action_connect">Подключить</string>
     <string name="action_disconnect">Отключить</string>
@@ -431,7 +293,6 @@
     <string name="notification_connected_title">GhostESP подключен</string>
     <string name="notification_connected_msg">Устройство успешно подключено</string>
     <string name="title_share_csv">Поделиться CSV</string>
-
     <string name="label_2_4ghz">2.4 ГГц</string>
     <string name="label_5ghz">5 ГГц</string>
     <string name="terminal_separator">----------------------------------------</string>
@@ -463,8 +324,6 @@
     <string name="label_gigabytes_short">ГБ</string>
     <string name="action_write">Записать</string>
     <string name="action_emulate_short">Эмуль</string>
-
-    <!-- Common Actions -->
     <string name="action_refresh">Обновить</string>
     <string name="action_cancel">Отмена</string>
     <string name="action_dismiss">Закрыть</string>
@@ -473,8 +332,6 @@
     <string name="action_back">Назад</string>
     <string name="action_save">Сохранить</string>
     <string name="action_start">Старт</string>
-
-    <!-- Dashboard -->
     <string name="header_quick_links">Быстрые ссылки</string>
     <string name="header_quick_actions">Быстрые действия</string>
     <string name="header_channel_congestion">Загруженность каналов</string>
@@ -511,8 +368,6 @@
     <string name="msg_connect_scan_networks">Подключитесь и сканируйте сети</string>
     <string name="action_scan_networks">Сканировать сети</string>
     <string name="action_connect_scan">Подключить и сканировать</string>
-
-    <!-- WiFi -->
     <string name="wifi_status_connected_to">Подключено к %1$s</string>
     <string name="wifi_status_ready_usb">Подключено через USB serial</string>
     <string name="wifi_status_ready_wireless">Подключено через беспроводной мост</string>
@@ -529,7 +384,7 @@
     <string name="label_beacon_spam">Beacon Spam</string>
     <string name="label_karma">Karma</string>
     <string name="label_rick_roll">Rick Roll</string>
-    <string name="msg_scanning_stations">Поиск станций&#8230;</string>
+    <string name="msg_scanning_stations">Поиск станций…</string>
     <string name="msg_found_networks_count">Найдено сетей: %1$d</string>
     <string name="msg_no_networks_found_hint">Сети не найдены - Нажмите Поиск</string>
     <string name="label_unassociated_stations">Неассоциированные станции (%1$d)</string>
@@ -587,7 +442,7 @@
     <string name="capture_mode_802154">802.15.4</string>
     <string name="label_auto">Авто</string>
     <string name="label_custom_channel">Свой канал</string>
-    <string name="placeholder_custom_channel">36, 149, 26&#8230;</string>
+    <string name="placeholder_custom_channel">36, 149, 26…</string>
     <string name="msg_custom_channel_hint">Необязательно. Оставьте пустым для авто или выберите кнопку.</string>
     <string name="msg_custom_channel_error">Введите положительный номер канала.</string>
     <string name="action_start_capture_channel">Старт Канал %1$d</string>
@@ -626,7 +481,7 @@
     <string name="label_parse_errors">Ошибки парсинга</string>
     <string name="action_hide_raw_response">Скрыть сырой ответ</string>
     <string name="action_show_raw_response">Показать сырой ответ</string>
-    <string name="msg_fetching_device_info">Получение инфо об устройстве&#8230;</string>
+    <string name="msg_fetching_device_info">Получение инфо об устройстве…</string>
     <string name="action_hide_serial_debug">Скрыть серийный лог</string>
     <string name="action_show_serial_debug">Серийный лог (%1$d)</string>
     <string name="title_coming_soon">Скоро будет</string>
@@ -634,8 +489,6 @@
     <string name="title_not_supported">Не поддерживается</string>
     <string name="msg_not_supported">Эта функция требует аппаратной поддержки, отсутствующей на вашем устройстве.</string>
     <string name="action_proceed">Продолжить</string>
-
-    <!-- Device Features -->
     <string name="feature_display">Экран</string>
     <string name="feature_touchscreen">Тачскрин</string>
     <string name="feature_status_display">Информационный экран</string>
@@ -660,7 +513,6 @@
     <string name="feature_s3twatch">S3TWatch</string>
     <string name="feature_sd_card_spi">SD карта (SPI)</string>
     <string name="feature_sd_card_mmc">SD карта (MMC)</string>
-
     <string name="label_wired">Проводной</string>
     <string name="label_baud_rate">Скорость (Baud)</string>
     <string name="label_manufacturer">Производитель: %1$s</string>
@@ -671,15 +523,11 @@
     <string name="label_raw_usb_devices">Raw USB устройства: %1$d</string>
     <string name="label_version_beta">v0.5.0-BETA</string>
     <string name="desc_app_icon">Иконка GhostESP Companion</string>
-
-    <!-- Device Selection -->
     <string name="title_select_device">Выбор устройства</string>
     <string name="title_no_devices_found">Устройства не найдены</string>
     <string name="msg_no_serial_devices">Устройства не найдены</string>
     <string name="action_show_debug_log">Показать лог отладки (%1$d)</string>
     <string name="action_hide_debug_log">Скрыть лог отладки</string>
-
-    <!-- BLE -->
     <string name="label_signal">Сигнал</string>
     <string name="label_type">Тип</string>
     <string name="msg_no_ble_devices">Устройства не найдены</string>
@@ -688,11 +536,11 @@
     <string name="ble_ready_usb">Готов по USB</string>
     <string name="ble_ready_wireless">Готов через беспроводной мост</string>
     <string name="ble_ready_operations">Готов к операциям BLE</string>
-    <string name="msg_please_wait">Пожалуйста, подождите&#8230;</string>
+    <string name="msg_please_wait">Пожалуйста, подождите…</string>
     <string name="msg_retry_connection">Нажмите, чтобы повторить подключение</string>
     <string name="msg_connect_to_continue">Подключите GhostESP для продолжения</string>
     <string name="title_select_ble_bridge">Выберите BLE мост</string>
-    <string name="msg_scanning_bridges">Поиск BLE мостов GhostESP&#8230;</string>
+    <string name="msg_scanning_bridges">Поиск BLE мостов GhostESP…</string>
     <string name="msg_no_bridges_found">BLE мосты не найдены</string>
     <string name="action_stop_scan_mode">Остановить %1$s</string>
     <string name="action_start_scan_mode">Начать %1$s</string>
@@ -713,14 +561,11 @@
     <string name="signal_excellent">Отлично</string>
     <string name="signal_good">Хорошо</string>
     <string name="signal_weak">Слабо</string>
-
-    <!-- BLE Modes -->
     <string name="ble_scan_mode_flipper">Поиск Flipper</string>
     <string name="ble_scan_mode_spam">Детектор Spam</string>
     <string name="ble_scan_mode_airtag">AirTag Сканирование</string>
     <string name="ble_scan_mode_raw">Raw сканирование</string>
     <string name="ble_scan_mode_gatt">GATT сканирование</string>
-
     <string name="ble_spam_mode_apple">Apple (iOS всплывающее окно)</string>
     <string name="ble_spam_mode_microsoft">Microsoft (Swift Pair)</string>
     <string name="ble_spam_mode_samsung">Samsung (Быстрая настройка)</string>
@@ -732,7 +577,7 @@
     <string name="label_emulate_tags">Эмуляция меток</string>
     <string name="label_saved">Сохранено</string>
     <string name="label_view_saved_tags">Посмотреть сохраненные</string>
-    <string name="msg_waiting_for_tag">Ожидание NFC метки&#8230;</string>
+    <string name="msg_waiting_for_tag">Ожидание NFC метки…</string>
     <string name="msg_place_tag_hint">Поднесите метку к устройству</string>
     <string name="label_recent_tags">Недавние метки (%1$d)</string>
     <string name="label_uid_prefix">UID: %1$s</string>
@@ -746,8 +591,6 @@
     <string name="msg_no_remotes_found">Пульты не найдены на устройстве</string>
     <string name="action_learn_remote">Обучить пульт</string>
     <string name="msg_ir_not_supported">Это устройство не имеет ИК аппаратной поддержки. Функции пультов требуют ИК передатчика/приемника.</string>
-
-    <!-- Settings -->
     <string name="header_app_settings">Настройки приложения</string>
     <string name="setting_dark_mode">Тёмная тема</string>
     <string name="setting_dark_mode_sub">Использовать тёмную тему</string>
@@ -762,7 +605,6 @@
     <string name="header_about">О приложении</string>
     <string name="msg_app_desc">Приложение-компаньон для устройств GhostESP. Управляйте WiFi, BLE, NFC, ИК-портом и многим другим.</string>
     <string name="msg_app_desc_short">Приложение-компаньон для устройств GhostESP</string>
-
     <string name="label_wardrive_advanced">Расширенные параметры вардрайва</string>
     <string name="label_wd_helper">Режим помощника</string>
     <string name="msg_wd_helper_hint">Отправлять наблюдения парному GhostESP (--helper)</string>
@@ -779,7 +621,8 @@
     <string name="msg_display_only_features">Airspace Monitor и Packet Visualizer работают только на экране устройства и не имеют CLI-команд, поэтому ими нельзя управлять из приложения.</string>
     <string name="capture_mode_wireshark">Wireshark WiFi</string>
     <string name="capture_mode_wireshark_ble">Wireshark BLE</string>
-    <string name="label_wireshark_capture">Стрим в Wireshark</string>    <string name="action_browse_nfc_files">Обзор SD-карты&#8230;</string>
+    <string name="label_wireshark_capture">Стрим в Wireshark</string>
+    <string name="action_browse_nfc_files">Обзор SD-карты…</string>
     <string name="action_dhcp_display">Показать статистику DHCP</string>
     <string name="action_edit_quick_links">Изменить быстрые ссылки</string>
     <string name="action_export_hc">Экспорт .hc22000</string>
@@ -970,4 +813,25 @@
     <string name="title_picopass">PicoPass / iCLASS</string>
     <string name="title_standard_scan">Стандартное сканирование</string>
     <string name="label_pineap_detection">Обнаружение PineAP</string>
+    <!-- Bổ sung 2026-11-28: 20 chuỗi còn thiếu để lint MissingTranslation không lỗi -->
+    <string name="action_recenter_map">Центрировать карту</string>
+    <string name="label_exec_buffer_size">Размер буфера выполнения</string>
+    <string name="label_keycode_short">KeyCode</string>
+    <string name="label_keysend">Keysend</string>
+    <string name="label_manufacturer_short">Производитель</string>
+    <string name="label_mod_short">Mod</string>
+    <string name="label_pid_short">PID</string>
+    <string name="label_product_short">Продукт</string>
+    <string name="label_randomize_usb">Случайные данные USB</string>
+    <string name="label_signal_weak_to_strong">слабый &#8594; сильный</string>
+    <string name="label_status_query">Запрос статуса</string>
+    <string name="label_vid_short">VID</string>
+    <string name="label_wifi_short">Wi-Fi</string>
+    <string name="msg_no_picopass">Метка PicoPass/iCLASS не найдена</string>
+    <string name="msg_picopass_auth_failed">Ошибка аутентификации; CSN/config/AIA прочитаны</string>
+    <string name="msg_tap_to_open">Нажмите, чтобы открыть</string>
+    <string name="msg_tap_to_open_downloads">Нажмите, чтобы открыть Загрузки</string>
+    <string name="title_download_complete">Загрузка завершена</string>
+    <string name="title_exec_status">Выполнение / Статус</string>
+    <string name="title_usb_config">Конфиг USB</string>
 </resources>
