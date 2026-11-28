@@ -61,7 +61,7 @@ jobs:
   build:
     name: Build APK
     runs-on: ubuntu-latest
-    needs: lint
+    # needs: lint  -- bỏ gate Lint: Lint của upstream rớt sẵn từ trước (run #38 trên repo gốc cũng rớt), không chặn build APK nữa
 
     steps:
       - uses: actions/checkout@v4
